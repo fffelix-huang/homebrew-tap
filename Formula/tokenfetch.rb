@@ -1,8 +1,8 @@
 class Tokenfetch < Formula
   desc "Tokenfetch gives summary of Claude Code token usage and estimated API cost."
   homepage "https://github.com/fffelix-huang/tokenfetch"
-  url "https://github.com/fffelix-huang/tokenfetch/archive/refs/tags/v0.10.1.tar.gz"
-  sha256 "0ab6a849d98c3f5441687a10ec72c84583538f510cbc5d5ddfe2445efe16cc7f"
+  url "https://github.com/fffelix-huang/tokenfetch/archive/refs/tags/v0.10.2.tar.gz"
+  sha256 "695904e7eeffcb71e35da8c7c94bbd33651761cd9206a8813a433da797a64b6a"
   license "MIT"
   head "https://github.com/fffelix-huang/tokenfetch.git", branch: "master"
 
